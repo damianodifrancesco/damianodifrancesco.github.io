@@ -21,7 +21,7 @@ nav_order: 3
 </details>
 <br>
 
-***[Evaporating Upside: Temperature Shocks and Macroeconomic Tail Risk](https://drive.google.com/file/d/1dZtzZTW7IsLYilZ1bpIOOokWq-tHtMZd/view?usp=drive_link)*** (with C. Brownlees, G. Fagiolo and F. Lamperti)  
+***[Evaporating Upside: Temperature Shocks and Macroeconomic Tail Risk](https://drive.google.com/file/d/1dZtzZTW7IsLYilZ1bpIOOokWq-tHtMZd/view?usp=drive_link)*** (with C. Brownlees, G. Fagiolo and F. Lamperti)  <em>(Submitted)</em>
 <details>
   <summary>Abstract</summary>
   <p>
@@ -32,13 +32,21 @@ nav_order: 3
 </details>
 <br>
 
-***[Estimation of DSGE models by Non-Gaussian Vector Autoregressions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6946142)*** (with M. Martinoli, A. Moneta, and R. Seri) <em>(Submitted)</em>
+***[Estimation of DSGE models by Non-Gaussian Vector Autoregressions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6946142)*** (with M. Martinoli, A. Moneta, and R. Seri) 
 <details>
   <summary>Abstract</summary>
   <p>
     We propose a new impulse response matching procedure for estimating the parameters of a dynamic stochastic general equilibrium (DSGE) model from observed macroeconomic time series. Our estimator hinges on an indirect inference approach in which the auxiliary model is a structural vector autoregressive (SVAR) model. The SVAR model is identified using independent component analysis. A specificity of our approach is that, by using a minimum distance index, we exploit the non-Gaussianity of the observed data, but we allow the model-simulated data to be Gaussian. We derive the asymptotic properties of the estimator and we conduct a Monte Carlo simulation to study the performance of the proposed procedure. Finally, we present an application to a simple New Keynesian DSGE model.
   </p>
   <p><u>Presented at:</u> 35<sup>th</sup> EC<sup>2</sup> Conference; 12<sup>th</sup> Conference of the International Association for Applied Econometrics (IAAE 2024, Tessaloniki)*; 8<sup>th</sup> RCEA Time Series Econometrics Workshop (2025, London)*; 17<sup>th</sup> International Conference on Computational and Financial Econometrics (CFE 2023, Berlin); Italian Congress of Econometrics and Empirical Economics (ICEEE 2023).</p>
+</details>
+<br>
+
+***[Distance Covariance for ICA-based Identification: Asymptotic Theory and Estimation](https://arxiv.org/abs/2612.18562)*** (with M. Martinoli, A. Moneta, and R. Seri) 
+  <summary>Abstract</summary>
+  <p>
+   We establish the asymptotic properties of the distance covariance estimator for independent component analysis (ICA). We first derive its limiting distribution in a general setting and then extend the analysis to the case in which the independent components are estimated from the vector autoregressive (VAR) reduced-form innovations. Our results account for the estimation uncertainty of the reduced-form parameters and provide the basis for statistical inference on the contemporaneous impact matrix and the associated impulse responses. Monte Carlo simulations show that our estimator performs favorably in finite samples relative to alternative (semi-)nonparametric ICA estimator. Our outcomes provide a theoretical foundation for applications of ICA to models identification.
+  </p>
 </details>
 <br>
 
