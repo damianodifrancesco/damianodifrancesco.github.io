@@ -93,4 +93,14 @@ Do temperature shocks affect economic activity? And for how long? We show that a
   </p>
 <br>
 
+***The Macroeconomic Effects of Climate Change: Why Estimates Differ and What They Tell Us*** (with M. Coronese , F. Lamperti, A. Roventini)
+<details>
+<summary>Abstract</summary>
+  <p>
+  </p>
+<br>
+
+The Macroeconomic Effects of Climate Change:
+Why Estimates Differ and What They Tell Us
+
 <p><em>* Indicates presentation by coauthor</em></p>
